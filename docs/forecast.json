@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T07:00:36Z",
+  "generated_utc": "2026-11-30T20:44:37Z",
   "forecast_date": "2026-11-29",
   "start_price": 59982.21,
   "regime": "D",
@@ -277,14 +277,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $57,500 in November?",
-        "market_price_cents": 15.5,
-        "raw_edge_pp": 43.7,
-        "net_edge_pp": 41.7,
+        "market_price_cents": 47.5,
+        "raw_edge_pp": 11.7,
+        "net_edge_pp": 9.7,
         "trade_direction": "BUY YES",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"12992263475116625548755655055752123611585267140252400549573963321428684758618\", \"23159557012291462045541653594313475998237953011544638996400950855141050629171\"]",
         "condition_id": "0x68f425a37a2bf693d43de418335b00841af699ef37cc5cb6634c83432c6541cd",
-        "fetched_utc": "2026-11-30T07:00:36Z"
+        "fetched_utc": "2026-11-30T20:44:37Z"
       }
     },
     "55000": {
@@ -300,14 +300,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $55,000 in November?",
-        "market_price_cents": 3.5,
-        "raw_edge_pp": 34.1,
-        "net_edge_pp": 32.1,
+        "market_price_cents": 2.2,
+        "raw_edge_pp": 35.3,
+        "net_edge_pp": 33.3,
         "trade_direction": "BUY YES",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"86818214716339720623824297871888907455819034267198335174718592093543870031596\", \"34486274497219401190105867456670397932477225968828604202014096609283683225717\"]",
         "condition_id": "0x7cfd775dc4f2bedbc43fe70493e88a340fcdb0986727c15f4963237231bb806d",
-        "fetched_utc": "2026-11-30T07:00:36Z"
+        "fetched_utc": "2026-11-30T20:44:37Z"
       }
     },
     "52500": {
@@ -402,7 +402,18 @@
         "14": 0.7104
       },
       "calibration_haircut": 0.85,
-      "haircut_key": "D"
+      "haircut_key": "D",
+      "polymarket": {
+        "contract": "Will Bitcoin reach $60,000 in November?",
+        "market_price_cents": 8.5,
+        "raw_edge_pp": 62.5,
+        "net_edge_pp": 60.5,
+        "trade_direction": "BUY YES",
+        "edge_label": "STRONG",
+        "clob_token_ids": "[\"28382431378538871646148819698046725432898309247268594443292236156203056186166\", \"28691859089204056692226181791048599481979016627405154296942611516349333171568\"]",
+        "condition_id": "0x696ea2e2b2d332d1802a42c8d682bdec5904af92261b8c631e3c383d2310a5b1",
+        "fetched_utc": "2026-11-30T20:44:37Z"
+      }
     },
     "62500": {
       "direction": "above",
@@ -424,18 +435,7 @@
         "14": 0.5193
       },
       "calibration_haircut": 0.85,
-      "haircut_key": "D",
-      "polymarket": {
-        "contract": "Will Bitcoin reach $62,500 in November?",
-        "market_price_cents": 13.5,
-        "raw_edge_pp": 38.4,
-        "net_edge_pp": 36.4,
-        "trade_direction": "BUY YES",
-        "edge_label": "STRONG",
-        "clob_token_ids": "[\"65522300783941941195397216501000123212688046781591407741543360908052351838166\", \"34707513844887842370138214996834199197865558012550969315263230796239071124712\"]",
-        "condition_id": "0xaa7e93dd8215e9819e80f30015e42d481ec4fb5f90cda7e6771524612b2cafa7",
-        "fetched_utc": "2026-11-30T07:00:36Z"
-      }
+      "haircut_key": "D"
     },
     "65000": {
       "direction": "above",
@@ -457,18 +457,7 @@
         "14": 0.314
       },
       "calibration_haircut": 0.75,
-      "haircut_key": "D",
-      "polymarket": {
-        "contract": "Will Bitcoin reach $65,000 in November?",
-        "market_price_cents": 1.6,
-        "raw_edge_pp": 29.8,
-        "net_edge_pp": 27.8,
-        "trade_direction": "BUY YES",
-        "edge_label": "STRONG",
-        "clob_token_ids": "[\"71536471799782401560538271803114666256335347470406712059856508939534150850306\", \"11671905458501352022881941755142683247485876103626708363186366666337310704605\"]",
-        "condition_id": "0x1444c23bbb16890b3c128f420d7dffcc1034b27c1a0832c6301586ac4154caca",
-        "fetched_utc": "2026-11-30T07:00:36Z"
-      }
+      "haircut_key": "D"
     },
     "67500": {
       "direction": "above",
