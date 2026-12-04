@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T06:00:30Z",
+  "generated_utc": "2026-12-04T07:00:39Z",
   "forecast_date": "2026-12-03",
   "start_price": 52832.89,
   "regime": "D",
@@ -289,14 +289,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $50,000 in December?",
-        "market_price_cents": 83.0,
-        "raw_edge_pp": -29.7,
-        "net_edge_pp": -27.7,
+        "market_price_cents": 83.5,
+        "raw_edge_pp": -30.2,
+        "net_edge_pp": -28.2,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"681113194397166992177788810512474681405071988341774677373751113486690156544\", \"681113194397166992177788810512474681405071988341774677373751113486690156545\"]",
         "condition_id": "0x01817f147feddd9901b6cb9cafa5b8cd21000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "47500": {
@@ -312,14 +312,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $47,500 in December?",
-        "market_price_cents": 63.0,
-        "raw_edge_pp": -31.6,
-        "net_edge_pp": -29.6,
+        "market_price_cents": 64.0,
+        "raw_edge_pp": -32.6,
+        "net_edge_pp": -30.6,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"756649234680164587699920627035273233365172486118626038149197110739696877568\", \"756649234680164587699920627035273233365172486118626038149197110739696877569\"]",
         "condition_id": "0x01ac3f8ff3aecc7715fd281c0f1448f2da000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "45000": {
@@ -335,14 +335,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $45,000 in December?",
-        "market_price_cents": 44.5,
-        "raw_edge_pp": -28.8,
-        "net_edge_pp": -26.8,
+        "market_price_cents": 45.0,
+        "raw_edge_pp": -29.3,
+        "net_edge_pp": -27.3,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"541157631365925754982748847559817360206231462059627689718729654487864049664\", \"541157631365925754982748847559817360206231462059627689718729654487864049665\"]",
         "condition_id": "0x013248cc25c522602df75d8c2fc5ccba3b000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "42500": {
@@ -358,14 +358,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $42,500 in December?",
-        "market_price_cents": 35.5,
-        "raw_edge_pp": -28.7,
-        "net_edge_pp": -26.7,
+        "market_price_cents": 35.0,
+        "raw_edge_pp": -28.2,
+        "net_edge_pp": -26.2,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"580666362697438753629956578181581545086314136586640393995714956225094352896\", \"580666362697438753629956578181581545086314136586640393995714956225094352897\"]",
         "condition_id": "0x0148a54070ad6e08136f39cf0301d21093000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "40000": {
@@ -381,14 +381,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $40,000 in December?",
-        "market_price_cents": 25.4,
-        "raw_edge_pp": -22.9,
-        "net_edge_pp": -20.9,
+        "market_price_cents": 26.6,
+        "raw_edge_pp": -24.1,
+        "net_edge_pp": -22.1,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"775364221243146249608172864034573508982286302396207486244038038567941832704\", \"775364221243146249608172864034573508982286302396207486244038038567941832705\"]",
         "condition_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "37500": {
@@ -404,14 +404,14 @@
       },
       "polymarket": {
         "contract": "Will Bitcoin dip to $37,500 in December?",
-        "market_price_cents": 19.1,
-        "raw_edge_pp": -18.4,
-        "net_edge_pp": -16.4,
+        "market_price_cents": 19.9,
+        "raw_edge_pp": -19.1,
+        "net_edge_pp": -17.1,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"557179880043471760577540685626788517156431510251477802121798474090716069888\", \"557179880043471760577540685626788517156431510251477802121798474090716069889\"]",
         "condition_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "35000": {
@@ -449,14 +449,14 @@
       "haircut_key": "D",
       "polymarket": {
         "contract": "Will Bitcoin reach $55,000 in December?",
-        "market_price_cents": 71.5,
-        "raw_edge_pp": -20.9,
-        "net_edge_pp": -18.9,
+        "market_price_cents": 72.0,
+        "raw_edge_pp": -21.4,
+        "net_edge_pp": -19.4,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"854096930420141218589331824312116127302630407808499275553804823306319167488\", \"854096930420141218589331824312116127302630407808499275553804823306319167489\"]",
         "condition_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "57500": {
@@ -482,14 +482,14 @@
       "haircut_key": "D",
       "polymarket": {
         "contract": "Will Bitcoin reach $57,500 in December?",
-        "market_price_cents": 53.5,
-        "raw_edge_pp": -25.1,
-        "net_edge_pp": -23.1,
+        "market_price_cents": 52.5,
+        "raw_edge_pp": -24.1,
+        "net_edge_pp": -22.1,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"465684889999920282138657356854664774677200249068774451306168882856001011712\", \"465684889999920282138657356854664774677200249068774451306168882856001011713\"]",
         "condition_id": "0x0107917c952bc2e99e2a8a0281942c7c3d000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "60000": {
@@ -515,14 +515,14 @@
       "haircut_key": "D",
       "polymarket": {
         "contract": "Will Bitcoin reach $60,000 in December?",
-        "market_price_cents": 38.8,
-        "raw_edge_pp": -27.2,
-        "net_edge_pp": -25.2,
+        "market_price_cents": 39.5,
+        "raw_edge_pp": -27.8,
+        "net_edge_pp": -25.8,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"902650419928702595121963164771385783447000967487341415329930222766347255808\", \"902650419928702595121963164771385783447000967487341415329930222766347255809\"]",
         "condition_id": "0x01fee1cce52be924730cca9a7f9af535d3000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "62500": {
@@ -555,7 +555,7 @@
         "edge_label": "STRONG",
         "clob_token_ids": "[\"710221696997209307907651143505254742670081707271538045753503817057611808768\", \"710221696997209307907651143505254742670081707271538045753503817057611808769\"]",
         "condition_id": "0x0191f8a2de587201e57babef95f79868fd000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "65000": {
@@ -588,7 +588,7 @@
         "edge_label": "STRONG",
         "clob_token_ids": "[\"526296780063401261365478533379393769923666313880247924764908331195145650176\", \"526296780063401261365478533379393769923666313880247924764908331195145650177\"]",
         "condition_id": "0x0129df9889779f1e5aa5ae86d3eb160e9a000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "67500": {
@@ -614,14 +614,14 @@
       "haircut_key": "D",
       "polymarket": {
         "contract": "Will Bitcoin reach $67,500 in December?",
-        "market_price_cents": 11.5,
-        "raw_edge_pp": -9.6,
-        "net_edge_pp": -7.6,
+        "market_price_cents": 12.5,
+        "raw_edge_pp": -10.6,
+        "net_edge_pp": -8.6,
         "trade_direction": "BUY NO",
         "edge_label": "STRONG",
         "clob_token_ids": "[\"568133350439025056942082910077545623122427639359117926286674215067130527744\", \"568133350439025056942082910077545623122427639359117926286674215067130527745\"]",
         "condition_id": "0x01418d552db8211749474d77f7df08eb9a000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     },
     "70000": {
@@ -647,14 +647,14 @@
       "haircut_key": "D",
       "polymarket": {
         "contract": "Will Bitcoin reach $70,000 in December?",
-        "market_price_cents": 7.5,
-        "raw_edge_pp": -6.4,
-        "net_edge_pp": -4.4,
+        "market_price_cents": 8.0,
+        "raw_edge_pp": -6.9,
+        "net_edge_pp": -4.9,
         "trade_direction": "BUY NO",
         "edge_label": "MODERATE",
         "clob_token_ids": "[\"804333567434568117901185024691928631558150782381849335060711262470096814080\", \"804333567434568117901185024691928631558150782381849335060711262470096814081\"]",
         "condition_id": "0x01c73c9627c37b3a4a59e75e98a3573908000000000000000000000000000000",
-        "fetched_utc": "2026-12-04T06:00:30Z"
+        "fetched_utc": "2026-12-04T07:00:39Z"
       }
     }
   }
